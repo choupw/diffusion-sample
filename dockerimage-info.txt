@@ -1,0 +1,36 @@
+ros2 镜像：
+公司内网可用的docker源，可以拉取ros2镜像
+‍结论前置 ：
+公司内网有两个可用的 Docker 源可拉取 ROS2 相关镜像，
+分别适配 Debian 12 和 Ubuntu 22.04 系统。
+适配 Debian 12 系统的镜像镜像地址：hub.hobot.cc/saturnv/app/dev_env/debian12_cross:latest
+拉取命令：docker pull hub.hobot.cc/saturnv/app/dev_env/debian12_cross:latest
+说明：该镜像已预安装大部分 ROS2 Humble 编译所需基础库，
+x86 架构可直接编译通过，与 Matrix 6P 板子系统一致，Python 版本为 Python11，适合用于交叉编译 ROS2 工程后部署到板端。
+该镜像的历史版本信息可参考文档：SaturnV OS Docker 镜像 Release Notes && 软件说明书
+
+适配 Ubuntu 22.04 系统的镜像镜像地址：hub.hobot.cc/saturnv/app/dev_env/ubuntu22.04:ros2_build_p5
+拉取命令：docker pull hub.hobot.cc/saturnv/app/dev_env/ubuntu22.04:ros2_build_p5
+说明：该镜像为土五 ROS2 相关镜像，可用于在 Ubuntu 22.04 环境下编译 ROS2 Humble，完成后可将程序部署到 ARM 架构板端额外可参考的预配置镜像已配置好 ROS2 Humble 的 ARM 架构
+镜像：arm_ros2_humble.tar，可直接导入 Docker 使用，无需手动配置 ROS2 环境
+
+
+
+
+
+
+工具链openexpolorer镜像：
+ OE J6 3.8.0_rc5 提测版本
+
+版本包下载方式： http://gallery.hobot.cc/download/algorithmplatform/open_explorer/j6/project/release/linux/x86_64/general/gcc-12.2/3.8.0_rc5-py310-12.2/j6-3.8.0_rc5-py310-12.2.tgz
+
+ 
+
+GPU Docker（内网） 下载方式 ： docker pull hub.hobot.cc/aitools/ai_toolchain_ubuntu_22_j6_gpu:v3.8.0_rc5
+
+GPU Docker（外网） 下载方式 ： docker tag hub.hobot.cc/aitools/ai_toolchain_ubuntu_22_j6_gpu:v3.8.0_rc5 openexplorer/ai_toolchain_ubuntu_22_j6_gpu:v3.8.0_rc5
+
+ 
+CPU Docker（内网） 下载方式 ： docker pull hub.hobot.cc/aitools/ai_toolchain_ubuntu_22_j6_cpu:v3.8.0_rc5
+
+CPU Docker（外网） 下载方式 ： docker tag hub.hobot.cc/aitools/ai_toolchain_ubuntu_22_j6_cpu:v3.8.0_rc5 openexplorer/ai_toolchain_ubuntu_22_j6_cpu:v3.8.0_rc5

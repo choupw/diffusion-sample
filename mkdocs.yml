@@ -1,0 +1,27 @@
+site_name: 扩散模型用户手册
+theme: 
+  name: material
+  language: zh
+  features:
+    - content.code.annotate
+    - navigation.tabs
+    - navigation.indexes
+    - toc.integrate
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - 前言: index.md
+  - 基础理论: 
+      - 数学原理: fundamentals/math.md
+      - 核心概念: fundamentals/concepts.md
+  - 实现详解:
+      - 训练过程: implementation/training.md
+      - 推理过程: implementation/inference.md
+  - 应用适配: 
+      - 方法论: adaptation/methodology.md
+      - 轨迹生成案例: adaptation/trajectory.md
+      - 其他应用: adaptation/other.md
+  - 视觉辅助: visuals.md
+  - 附录: appendix.md

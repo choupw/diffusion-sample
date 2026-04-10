@@ -1,0 +1,14 @@
+.dual-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.theory-column {
+  padding: 1rem;
+  border-right: 1px solid #eee;
+}
+
+.code-column {
+  padding: 1rem;
+}

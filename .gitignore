@@ -1,0 +1,31 @@
+# 测试结果
+test_results/
+*.test.log
+tests_*.log
+test_*.tmp
+test_*.temp
+test_config.local.yaml
+test_env.local
+
+# 数据集（自动下载）
+data/
+
+# 训练产物
+checkpoints/
+models/
+generated_samples/
+sampling_steps/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
